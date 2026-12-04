@@ -1,2 +1,2 @@
 # demo
-auhtor:Niranjan 
+author:Niranjan 
